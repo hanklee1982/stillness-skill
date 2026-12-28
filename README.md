@@ -26,6 +26,18 @@ STILLNESS makes it possible to create a voluntary, personal spiritual practice s
 
 The themes are cultural illustrations, not claims about religious identity or authority. Scripture samples, translations and romanizations may require review. Recorded demonstrations are distinguished from device-generated reading aids.
 
+## Product preview
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/cfa71ea3-932d-4c0e-a728-b59ec1bca52c" alt="STILLNESS web practice preparation, Tibetan Buddhist theme with scripture and demo controls" width="100%"/></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/244aa48b-867e-4ec8-814e-46b2e8cada43" alt="STILLNESS scripture selection showing the Padmasambhava mantra and recorded learning controls" width="100%"/></td>
+  </tr>
+  <tr><td>Choose a personal practice space</td><td>Select a scripture and listen to a learning demonstration</td></tr>
+</table>
+
+Actual web product screenshots (Chinese interface shown). The user prepares a session and then practices personally. No personal practice history is shown.
+
 ## Get started in 3 steps
 
 ### 1. Use the web app — no AI installation required
