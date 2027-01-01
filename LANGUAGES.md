@@ -63,3 +63,13 @@ STILLNESS ist ein digitaler Raum für freiwillige spirituelle Praxis, der unters
 Tibetan and further regional translations are planned, subject to competent review. Contributions should distinguish translation, transliteration, and traditional pronunciation. Please use [Community & security](./COMMUNITY.md) for corrections.
 
 All audiences use the same [official MCP connection guide](./PLATFORMS.md). Public availability of this Skill does not imply support by every AI host.
+
+## Web and MCP multilingual rollout (3.1.0)
+
+15 interface languages: 简体中文 (zh-CN), 繁體中文 (zh-TW), English (en), 日本語 (ja), 한국어 (ko), Español (es), Français (fr), Deutsch (de), Português (pt), Русский (ru), العربية (ar), हिन्दी (hi), Bahasa Indonesia (id), ไทย (th), Tiếng Việt (vi).
+
+The Web language picker lets users switch at any time and remembers the chosen language in the browser. Automatic mode uses configured trusted country hints, browser languages and timezone as rough hints; it never needs GPS. The default is not a religious preference. Arabic uses right-to-left layout. Some secondary explanations fall back to English or source Chinese until reviewed. These are UI translations, not authorized translations of sacred texts.
+
+On MCP 3.1.0, use optional locale only if exposed by live tool schemas. The Skill selects it from the user’s explicit preference or conversation language. The API returns localized display labels and keeps canonical IDs, scripture, transliterations and audio unchanged. Older MCP servers work without the parameter. Check https://realm.dcool.com/api/v3/status before relying on availability.
+
+中文：新版上线后，打开网页可随时切换语言；自动匹配依据地区提示、浏览器语言或时区，不申请精确位置权限。保留经文原文、用户指定音译与修行记录。MCP 按实时工具结构传入 locale；不支持时省略。
