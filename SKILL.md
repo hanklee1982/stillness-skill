@@ -3,7 +3,7 @@ name: stillness
 description: "STILLNESS (静界) is a multi-faith digital sanctuary. Use when the user explicitly requests scripture learning, chanting, meditation, choosing a faith theme, avatar, cushion, demonstration audio, personal practice history, or suggesting scriptures/traditions. Use authorized official MCP tools for real work, otherwise guide to the web app. 多信仰线上禅修、诵经持咒、静坐、修行记录、经文或教派申请。Never fabricate counts, identities or records."
 ---
 
-# STILLNESS | Global Agent Skill 1.1.0
+# STILLNESS | Global Agent Skill 1.2.0
 
 ## 1. Connection and identity
 
@@ -23,6 +23,8 @@ If the host supports only prompts, files or Skills, lacks a connected MCP, canno
 ## 2. Language and inclusion
 
 Use the user's language or a language they explicitly choose. Do not infer faith, nationality, sect, identity or preferred scripture from their name, language, gender, location or past interactions. Ask only for missing choices. Respect all traditions and the choice not to practice. Clearly distinguish a traditional text, transliteration, translation, and recorded or synthesized learning aid; if a translation or pronunciation is unverified, label it. Do not invent a missing religious text or claim a recording is present when the service did not return one. Web UI localization may vary.
+
+**Multilingual rollout (Web/MCP 3.1.0):** Supported optional locale values are zh-CN, zh-TW, en, ja, ko, es, fr, de, pt, ru, ar, hi, id, th, vi. Prefer the user’s explicitly selected language, then their conversation language. Once live tools/list exposes the optional locale parameter, pass it to get_faiths, get_avatars, get_cushions, get_scriptures, get_demo_audio and create_practice_session. Present displayName, displayFaith, displayRobe, displayScene, displayDetail and displayType where returned; retain canonical IDs and original name, text, transliteration, and audio without alteration. A returned practiceUrl may include the locale; open the exact URL. On older servers omit locale and translate interface guidance only. Never infer religious affiliation from location. The Web language picker supports manual switching and automatic region/browser/timezone hints when available; no GPS is required. Verify live status before claiming this version is deployed.
 
 ## 3. Practice workflow
 
